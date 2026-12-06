@@ -1,0 +1,20 @@
+{
+  "name": "large_image_source_pil",
+  "package": "large-image-source-pil",
+  "version": "1.0.0",
+  "title": "مكتبة large_image_source_pil — مكتبة large_image_source_pil للغة APL للغة APL",
+  "description": "مكتبة large_image_source_pil للغة APL. كلمات عربية للغة APL تلف حزمة large_image_source_pil.",
+  "entry": "large_image_source_pil_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "large-image-source-pil"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "large_image_source_pil"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-large_image_source_pil"
+}
